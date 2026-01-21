@@ -37,6 +37,5 @@ Don't hesitate, say hi [![LinkedIn](https://img.shields.io/badge/Calendly-006BFF
 ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Crewai](https://img.shields.io/badge/crewai-001i?style=for-the-badge&logo=crewai&logoColor=white)
-![AutoGen](https://img.shields.io/badge/autogen-001i?style=for-the-badge&logo=crewai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/langchain-001i?style=for-the-badge&logo=langchain&logoColor=white)
 
