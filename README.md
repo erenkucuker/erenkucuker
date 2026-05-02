@@ -6,7 +6,7 @@ I am a technology-agnostic software developer who in love with software since ch
 Don't hesitate, say hi [![LinkedIn](https://img.shields.io/badge/Calendly-006BFF?logo=calendly&logoColor=fff&style=for-the-badge)](https://calendly.com/erenkucuker)
 
 
-👩‍💻 I'm currently building [mr.asin](https://mrasin.pro)
+👩‍💻 I'm currently building [mr.asin](https://mrasin.space)
 
 💬 I'm interested in about Web Dev., AI Models, AI Agents, Scraping, e-commerce, SaaS, and Self-taught learning topics.
 
