@@ -22,9 +22,7 @@ Don't hesitate, say hi [![LinkedIn](https://img.shields.io/badge/Calendly-006BFF
 ## 🛠 Tools I like to work with
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 ![Fiber](https://img.shields.io/badge/Fiber-go-black?style=for-the-badge&logo=Fiber-go&badgeColor=010101)
 ![Echo](https://img.shields.io/badge/Echo-go-black?style=for-the-badge&logo=Echo-go&badgeColor=010101)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
