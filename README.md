@@ -23,8 +23,6 @@ Don't hesitate, say hi [![LinkedIn](https://img.shields.io/badge/Calendly-006BFF
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![Fiber](https://img.shields.io/badge/Fiber-go-black?style=for-the-badge&logo=Fiber-go&badgeColor=010101)
-![Echo](https://img.shields.io/badge/Echo-go-black?style=for-the-badge&logo=Echo-go&badgeColor=010101)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 [![Remix](https://img.shields.io/badge/Remix-000?logo=remix&logoColor=fff&style=for-the-badge)](#)
 ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) 
